@@ -1,6 +1,6 @@
 {
   "$schema": "./node_modules/wrangler/config-schema.json",
-  "name": "cffk",
+  "name": "cffk-dp",
   "compatibility_date": "2026-03-12",
   "keep_vars": true,
   "main": "vike:server-entry",
@@ -12,8 +12,8 @@
   "d1_databases": [
     {
       "binding": "DB",
-      "database_name": "cffk_db",
-      "migrations_dir": "database/migrations",
+      "database_name": "cffk_dp",
+      "migrations_dir": "database/migrations","database_id": "7a898291-d4a4-44ca-8e3f-5813c6fc2089",
       // "database_id": "6ccaa772-9379-494a-8548-7a1bb74e30da" // 一键部署必须注释/
     }
   ],
